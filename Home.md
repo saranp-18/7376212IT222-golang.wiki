@@ -27,4 +27,7 @@ Welcome to the 7376212IT222-golang wiki!
 9) Login and Pushing a image in docker
 ![image](https://github.com/saranp-18/7376212IT222-golang/assets/163709073/d91d08e9-746d-4334-ba81-390c97917c5c)
 
-10) 
+10) Push to github
+![image](https://github.com/saranp-18/7376212IT222-golang/assets/163709073/d816850b-a6ee-451e-b8fb-199f25540e0b)
+
+
