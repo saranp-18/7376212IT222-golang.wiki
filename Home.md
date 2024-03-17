@@ -18,4 +18,13 @@ Welcome to the 7376212IT222-golang wiki!
 6) Testing hello-world message in server with port 8080.
 ![image](https://github.com/saranp-18/7376212IT222-golang/assets/163709073/e0440347-a799-4766-a8cb-6d0e687ead29)
 
-7) 
+7) Building a image in docker in terminal
+![image](https://github.com/saranp-18/7376212IT222-golang/assets/163709073/891e624e-84a8-417b-8e30-3eeee9e6d94c)
+
+8) Building multisatge-image in docker
+![image](https://github.com/saranp-18/7376212IT222-golang/assets/163709073/ece25999-ea4e-4cf8-92e9-2030481e51d2)
+
+9) Login and Pushing a image in docker
+![image](https://github.com/saranp-18/7376212IT222-golang/assets/163709073/d91d08e9-746d-4334-ba81-390c97917c5c)
+
+10) 
