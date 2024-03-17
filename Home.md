@@ -16,7 +16,6 @@ Welcome to the 7376212IT222-golang wiki!
 ![image](https://github.com/saranp-18/7376212IT222-golang/assets/163709073/378079fa-5302-4f59-bd7d-dfe4fffc265c)
 
 6) Testing hello-world message in server with port 8080.
-![image](https://github.com/saranp-18/7376212IT222-golang/assets/163709073/6ca7f1b2-4072-4373-8007-ae8179897495)
 ![image](https://github.com/saranp-18/7376212IT222-golang/assets/163709073/e0440347-a799-4766-a8cb-6d0e687ead29)
 
-7)
+7) 
